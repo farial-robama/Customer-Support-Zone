@@ -3,7 +3,7 @@ import Container from '../Container/Container';
 import "./Card.css";
 
 
-const Card = () => {
+const BannerCard = () => {
     return (
         <Container>
             <div className='flex justify-between gap-5'>
@@ -24,4 +24,4 @@ const Card = () => {
     );
 };
 
-export default Card;
+export default BannerCard;

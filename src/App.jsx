@@ -2,12 +2,31 @@
 
 import { Suspense, useEffect, useState } from 'react'
 import './App.css'
-import Card from './Components/Cards/Card'
+import BannerCard from './Components/BannerCards/BannerCard'
 import Navbar from './Components/Navbar/Navbar'
+import CustomerTickets from './Components/TicketsContainer/CustomerTickets'
 
 function App() {
 
   const [tickets, setTickets] = useState([])
+  const[inProgress, setInProgress] = useState([])
+  const [resolved, setResolved] = useState([])
+
+
+
+  const handleAddToTaskStatus =(ticket) => {
+    if (!inProgress.find((t) => t.id === ticket.id)) {
+      setInProgress([...inProgress, ticket])
+      alert(`Ticket "{ticket.title}" added to task Status`)
+    }
+  }
+
+
+  const handleComplete = (ticket) => {
+    setResolved([...resolved, ticket])
+    setInProgress(inProgress.filter((t) => t.id !==ticket.id))
+    alert(`Ticket "{ticket.title}" marked as Resolved`)
+  }
 
   useEffect(() => {
     fetch('/data.json')
@@ -21,33 +40,11 @@ function App() {
     <>
       <Navbar></Navbar>
 
-      <Card></Card>
+      <BannerCard></BannerCard>
 
       <Suspense fallback='loading..'>
 
-        <div>
-          <div>
-            <h1>Customer Tickets</h1>
-            <div className='grid md:grid-cols-2 grid-cols-1 gap-4'>
-              {tickets.map(ticket =>(
-                <div className='ticket bg-[#ffffff] rounded-xl shadow-2xs p-3.5'>
-              <div className='flex justify-between'>
-                <h3>{ticket.title}</h3>
-              <button className='btn'>{ticket.status}</button>
-              </div>
-              <p>{ticket.description}</p>
-              <div className='flex gap-5'>
-                <p>{ticket.id}</p>
-                <p>{ticket.priority}</p>
-                <p>{ticket.customer}</p>
-                <p>{ticket.createdAt}</p>
-              </div>
-            </div>
-              ))}
-            </div>
-            
-          </div>
-        </div>
+    <CustomerTickets tickets={tickets} setTickets={setTickets} inProgress={inProgress} resolved={resolved} handleAddToTaskStatus={handleAddToTaskStatus} handleComplete={handleComplete}></CustomerTickets>
       </Suspense>
 
 

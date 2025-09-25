@@ -13,7 +13,7 @@
     "title": "Payment not processed",
     "description": "Customer’s payment failed despite multiple attempts.",
     "customer": "Robert Smith",
-    "priority": "CRITICAL PRIORITY",
+    "priority": "MEDIUM PRIORITY",
     "status": "Open",
     "createdAt": "2/10/2024"
   },
@@ -49,7 +49,7 @@
     "title": "Bug in checkout page",
     "description": "Items disappear from cart when proceeding to checkout.",
     "customer": "David Martinez",
-    "priority": "CRITICAL PRIORITY",
+    "priority": "MEDIUM PRIORITY",
     "status": "In Progress",
     "createdAt": "5/03/2024"
   },
@@ -76,7 +76,7 @@
     "title": "Error 500 on reports page",
     "description": "Reports page throws server error when generating PDF.",
     "customer": "Ava Thomas",
-    "priority": "CRITICAL PRIORITY",
+    "priority": "HIGH PRIORITY",
     "status": "In Progress",
     "createdAt": "8/09/2024"
   },
