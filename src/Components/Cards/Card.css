@@ -1,0 +1,12 @@
+.card-bg-1{
+    background-image: url('../../assets/images/vector1.png'), linear-gradient(to right , #632EE3 ,#9F62F2);
+    background-size: contain;
+    background-position: center;
+    
+}
+.card-bg-2{
+    background-image: url('../../assets/images/vector1.png'), linear-gradient(to right , #54CF68 ,#00827A);
+    background-size: contain;
+    background-position: center;
+    
+}
