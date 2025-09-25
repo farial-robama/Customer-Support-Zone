@@ -1,0 +1,110 @@
+[
+  {
+    "id": "#1001",
+    "title": "Login issue",
+    "description": "User unable to log in with valid credentials.",
+    "customer": "Alice Johnson",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/16/2024"
+  },
+  {
+    "id": "#1002",
+    "title": "Payment not processed",
+    "description": "Customer’s payment failed despite multiple attempts.",
+    "customer": "Robert Smith",
+    "priority": "CRITICAL PRIORITY",
+    "status": "Open",
+    "createdAt": "2/10/2024"
+  },
+  {
+    "id": "#1003",
+    "title": "Slow website loading",
+    "description": "Website performance issues reported on mobile devices.",
+    "customer": "Emily Davis",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "3/05/2024"
+  },
+  {
+    "id": "#1004",
+    "title": "Password reset email not received",
+    "description": "Customer not receiving password reset emails.",
+    "customer": "Michael Brown",
+    "priority": "LOW PRIORITY",
+    "status": "Resolved",
+    "createdAt": "3/20/2024"
+  },
+  {
+    "id": "#1005",
+    "title": "Account locked",
+    "description": "Account locked due to suspicious login attempts.",
+    "customer": "Sophia Wilson",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "4/12/2024"
+  },
+  {
+    "id": "#1006",
+    "title": "Bug in checkout page",
+    "description": "Items disappear from cart when proceeding to checkout.",
+    "customer": "David Martinez",
+    "priority": "CRITICAL PRIORITY",
+    "status": "In Progress",
+    "createdAt": "5/03/2024"
+  },
+  {
+    "id": "#1007",
+    "title": "App crash on launch",
+    "description": "Mobile app crashes immediately after opening.",
+    "customer": "Olivia Garcia",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "6/15/2024"
+  },
+  {
+    "id": "#1008",
+    "title": "Feature request: Dark mode",
+    "description": "Customer requested dark mode for the dashboard.",
+    "customer": "Liam Anderson",
+    "priority": "LOW PRIORITY",
+    "status": "Closed",
+    "createdAt": "7/01/2024"
+  },
+  {
+    "id": "#1009",
+    "title": "Error 500 on reports page",
+    "description": "Reports page throws server error when generating PDF.",
+    "customer": "Ava Thomas",
+    "priority": "CRITICAL PRIORITY",
+    "status": "In Progress",
+    "createdAt": "8/09/2024"
+  },
+  {
+    "id": "#1010",
+    "title": "UI misalignment",
+    "description": "Buttons are misaligned on smaller screen resolutions.",
+    "customer": "William Harris",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "9/21/2024"
+  },
+  {
+    "id": "#1011",
+    "title": "Email notification delay",
+    "description": "Emails are delayed by several hours.",
+    "customer": "Isabella Clark",
+    "priority": "LOW PRIORITY",
+    "status": "Resolved",
+    "createdAt": "10/02/2024"
+  },
+  {
+    "id": "#1012",
+    "title": "Incorrect billing amount",
+    "description": "Customer billed twice for the same subscription period.",
+    "customer": "James Lewis",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "11/18/2024"
+  }
+]
