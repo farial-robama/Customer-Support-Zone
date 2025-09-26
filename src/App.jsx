@@ -6,6 +6,7 @@ import BannerCard from './Components/BannerCards/BannerCard'
 import Navbar from './Components/Navbar/Navbar'
 import CustomerTickets from './Components/TicketsContainer/CustomerTickets'
 import { toast, ToastContainer } from 'react-toastify'
+import Footer from './Components/Footer/Footer'
 
 function App() {
 
@@ -48,6 +49,8 @@ function App() {
 
     <CustomerTickets tickets={tickets} setTickets={setTickets} inProgress={inProgress} resolved={resolved} handleAddToTaskStatus={handleAddToTaskStatus} handleComplete={handleComplete}></CustomerTickets>
       </Suspense>
+
+      <Footer></Footer>
 
       <ToastContainer></ToastContainer>
 
