@@ -1,16 +1,34 @@
-# React + Vite
+**Answer to the following questions:**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**What is JSX, and why is it used?** <br>
+**Answer:** JSX(JavaScript XML) is a syntax extension for JavaScript that lets us write HTML-like code inside React. 
+JSX is used because it makes React code more readable, familier and declarative for developers.
+While it looks like HTML , React processes JSX into highly optimized JavaScript code, which can improve rendering performance.
 
-Currently, two official plugins are available:
+**What is the difference between State and Props?** <br>
+**Answer:** Difference between State and Props: <br>
+1. State - Internal data storage of a component.<br> Props - Data passed from parent to child component. 
+2. State can be updated using setState or useState(mutable). <br> Props is read-only(immutable)
+3. State defined inside component itself. <br> Props defined in parent,then passed to child.
+4. State is used to manage dynamic data that changes <br> Props is used to pass configuration/data to a component.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**What is the useState hook, and how does it work?** <br>
+**Answer:** A React hook used for managing state in functional components. <br>
+Syntax: 
+const [count, setCount] = useState (0); <br>
+How it works: <br>
+count - the current state value. <br>
+setCount - function to update the state. <br>
+Initial value= 0 <br>
 
-## React Compiler
+**How can you share state between components in React?** <br>
+**Answer:** **Ways to share state:**
+1. Lift State Up : Move state to the nearest common parent and pass it down by props.
+2. Context API : Share state globally without prop drilling.
+3. State management libraries : (Redux, Zustand, Recoil) for large apps. <br>
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**How is event handling done in React?** <br>
+**Answer:** Event handling in React is very similar to handling events in regular HTML, but with some key differences :
+1. CamelCase Naming: React events are named using camelCase, not lowercase (ex: onClick instead of onclick).
+2. Pass a function: We can pass a JavaScript function as the event handler, not a string (ex: onClick={handleClick} not onclick="handleClick()".
+3. Synthetic Events: React uses Synthetic Events for cross-browser compatibility.
