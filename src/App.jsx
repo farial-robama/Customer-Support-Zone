@@ -5,6 +5,7 @@ import './App.css'
 import BannerCard from './Components/BannerCards/BannerCard'
 import Navbar from './Components/Navbar/Navbar'
 import CustomerTickets from './Components/TicketsContainer/CustomerTickets'
+import { toast, ToastContainer } from 'react-toastify'
 
 function App() {
 
@@ -17,7 +18,7 @@ function App() {
   const handleAddToTaskStatus =(ticket) => {
     if (!inProgress.find((t) => t.id === ticket.id)) {
       setInProgress([...inProgress, ticket])
-      alert(`Ticket "{ticket.title}" added to task Status`)
+      toast(`Ticket "${ticket.title}" added to task Status`)
     }
   }
 
@@ -25,7 +26,7 @@ function App() {
   const handleComplete = (ticket) => {
     setResolved([...resolved, ticket])
     setInProgress(inProgress.filter((t) => t.id !==ticket.id))
-    alert(`Ticket "{ticket.title}" marked as Resolved`)
+    toast(`Ticket "${ticket.title}" marked as Resolved`)
   }
 
   useEffect(() => {
@@ -40,14 +41,14 @@ function App() {
     <>
       <Navbar></Navbar>
 
-      <BannerCard></BannerCard>
+      <BannerCard inProgressCount ={inProgress.length} resolvedCount={resolved.length}></BannerCard>
 
-      <Suspense fallback='loading..'>
+      <Suspense fallback='loading...'>
 
     <CustomerTickets tickets={tickets} setTickets={setTickets} inProgress={inProgress} resolved={resolved} handleAddToTaskStatus={handleAddToTaskStatus} handleComplete={handleComplete}></CustomerTickets>
       </Suspense>
 
-
+      <ToastContainer></ToastContainer>
 
     </>
   )
