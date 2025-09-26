@@ -26,6 +26,7 @@ function App() {
   const handleComplete = (ticket) => {
     setResolved([...resolved, ticket])
     setInProgress(inProgress.filter((t) => t.id !==ticket.id))
+    setTickets(tickets.filter((t) => t.id !==ticket.id))
     toast(`Ticket "${ticket.title}" marked as Resolved`)
   }
 
