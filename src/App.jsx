@@ -1,5 +1,4 @@
 
-
 import { Suspense, useEffect, useState } from 'react'
 import './App.css'
 import BannerCard from './Components/BannerCards/BannerCard'
@@ -7,6 +6,7 @@ import Navbar from './Components/Navbar/Navbar'
 import CustomerTickets from './Components/TicketsContainer/CustomerTickets'
 import { toast, ToastContainer } from 'react-toastify'
 import Footer from './Components/Footer/Footer'
+import Spinner from './Components/Spinner'
 
 function App() {
 
@@ -45,7 +45,7 @@ function App() {
 
       <BannerCard inProgressCount ={inProgress.length} resolvedCount={resolved.length}></BannerCard>
 
-      <Suspense fallback='loading...'>
+      <Suspense fallback={<Spinner></Spinner>}>
 
     <CustomerTickets tickets={tickets} setTickets={setTickets} inProgress={inProgress} resolved={resolved} handleAddToTaskStatus={handleAddToTaskStatus} handleComplete={handleComplete}></CustomerTickets>
       </Suspense>
