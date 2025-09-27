@@ -13,7 +13,7 @@ While it looks like HTML , React processes JSX into highly optimized JavaScript 
 4. State is used to manage dynamic data that changes <br> Props is used to pass configuration/data to a component.
 
 **What is the useState hook, and how does it work?** <br>
-**Answer:** A React hook used for managing state in functional components. <br>
+**Answer:**  **useState** hook is a React hook used for managing state in functional components. <br>
 Syntax: 
 const [count, setCount] = useState (0); <br>
 How it works: <br>
