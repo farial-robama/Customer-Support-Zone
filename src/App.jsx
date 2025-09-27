@@ -19,7 +19,7 @@ function App() {
   const handleAddToTaskStatus =(ticket) => {
     if (!inProgress.find((t) => t.id === ticket.id)) {
       setInProgress([...inProgress, ticket])
-      toast(`Ticket "${ticket.title}" added to task Status`)
+      toast(`Ticket "${ticket.title}" added to Task Status`)
     }
   }
 
